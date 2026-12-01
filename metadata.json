@@ -1,0 +1,6 @@
+{
+  "name": "Nelite",
+  "description": "Nelite — Installable offline-ready web browser with tabs, omnibox, bookmarks, history, extensions, password vault, DevTools, and cloud sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

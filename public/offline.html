@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nelite Web Browser — Offline</title>
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <style>
+      :root {
+        color-scheme: light dark;
+      }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        background: #0f172a;
+        color: #f8fafc;
+        padding: 24px;
+      }
+      .card {
+        max-width: 460px;
+        width: 100%;
+        border: 1px solid #1e293b;
+        background: #111827;
+        border-radius: 16px;
+        padding: 28px;
+        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 16px;
+      }
+      .brand img {
+        width: 36px;
+        height: 36px;
+        border-radius: 8px;
+      }
+      h1 {
+        margin: 0;
+        font-size: 20px;
+        font-weight: 600;
+      }
+      p {
+        margin: 10px 0 20px;
+        color: #94a3b8;
+        font-size: 14px;
+        line-height: 1.6;
+      }
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+      button,
+      a.btn {
+        border: none;
+        border-radius: 8px;
+        padding: 10px 16px;
+        font-size: 13px;
+        font-weight: 600;
+        cursor: pointer;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .primary {
+        background: #2563eb;
+        color: #ffffff;
+      }
+      .secondary {
+        background: #1e293b;
+        color: #e2e8f0;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <div class="brand">
+        <img src="/pwa-192x192.png" alt="Nelite Logo" />
+        <div>
+          <h1>You are currently offline</h1>
+        </div>
+      </div>
+      <p>
+        Nelite Web Browser could not reach external servers because your device has no active network connection. Cached internal pages, bookmarks, saved passwords, and the Offline Dino Runner remain available.
+      </p>
+      <div class="actions">
+        <button class="primary" type="button" onclick="window.location.reload()">Try Reconnecting</button>
+        <a class="btn secondary" href="/">Open Cached Nelite Shell</a>
+      </div>
+    </main>
+  </body>
+</html>
